@@ -37,6 +37,3 @@ Output de la requete.
 
 ![image](https://github.com/SonnyUplavan/oxygencs-grp02-eq12/assets/105386387/7da3b4e2-c95c-49e7-8f04-802dba578fdf)
 
-
-\
-![image]()
