@@ -10,6 +10,7 @@ Dans notre cas, nous avons utiliser l'API REST de github pour faire la requete d
 
 ![image](https://github.com/SonnyUplavan/oxygencs-grp02-eq12/assets/24690156/61f7fcba-4788-4505-a619-b6a0d01762d2)
 
+* Nous utilisons ce payload dans postman : http://127.0.0.1:5000/build-status
 * Permet d'avoir plus d'informations sur l'efficaité du pipeline de build.
 * Les données sont enregistrées sous forme JSon comme on peut voir dans l'exemple ci-dessous :
 
