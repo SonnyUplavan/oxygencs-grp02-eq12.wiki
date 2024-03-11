@@ -1,0 +1,1 @@
+## Pré-commit git hook
