@@ -17,3 +17,12 @@ Si une des étapes échoue le commit ne passera pas.
 
 
 ## Construction et déploiement de l'image Docker
+
+Nous avons le workflow suivant pour notre Pipeline d'intégration continue. Ce pipe s'éxécute lors qu'un push a été fait dans la branche main
+* Nous effectuons tout d'abord notre jobs de tests, ici nous lancons nos test unitaire en premier ensuite on applique le formatage si les tests passent.
+* Ensuite dans notre job build_docker:
+1. Elle va build 2 images, 1 avec le tag latest et un deuxieme avec le tag: build number (build number ici suit l'incrementation du run number)
+2. si les builds fonctionne on se connecte à notre DockerHub account et on pousse les deux images dans suplavan/oxygencs-grp02-eq12
+
+On a store nos credentials de Docker dans un secret repo dans notre repository du projet.
+![image](https://github.com/SonnyUplavan/oxygencs-grp02-eq12/assets/105386387/d94f1551-ed13-4157-aee6-606d012ae713)
