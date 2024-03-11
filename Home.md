@@ -13,4 +13,4 @@
 [Construction et déploiement de l'image Docker](https://github.com/SonnyUplavan/oxygencs-grp02-eq12/wiki/Int%C3%A9gration-continue#construction-et-d%C3%A9ploiement-de-limage-docker)
 
 ### Métriques d'intégration continue
-[Les métriques]()
+[Les métriques](https://github.com/SonnyUplavan/oxygencs-grp02-eq12/wiki/M%C3%A9triques-d'int%C3%A9gration-continue)
