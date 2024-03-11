@@ -1,4 +1,4 @@
-# Modification du code source (Variables d'environnement)
+## Modification du code source (Variables d'environnement)
 On utilise le module os afin d'obtenir les environnement variables pour oxygencs, s'ils ne sont pas disponible sur l'environnement on a des placeholders également.
 ![image](https://github.com/SonnyUplavan/oxygencs-grp02-eq12/assets/105386387/7cd1b4fb-d84b-410a-a311-95cf506affa9)
 
