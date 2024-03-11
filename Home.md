@@ -8,7 +8,7 @@
 [Conteneurisation]()
 
 ### Intégration continue
-[Pre-commit Git Hook]()
+[Pre-commit Git Hook](https://github.com/SonnyUplavan/oxygencs-grp02-eq12/wiki/Int%C3%A9gration-continue#pr%C3%A9-commit-git-hook)
 
 [Construction et déploiement de l'image Docker](https://github.com/SonnyUplavan/oxygencs-grp02-eq12/wiki/Int%C3%A9gration-continue#construction-et-d%C3%A9ploiement-de-limage-docker)
 
