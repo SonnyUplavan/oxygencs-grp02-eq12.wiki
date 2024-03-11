@@ -6,9 +6,14 @@ Voici les métriques utilisés pour l'intégration continue.
 ![image]()
 
 # Quantité de builds réussis/échoués:
+Dans notre cas, nous avons utiliser l'API REST de github pour faire la requete de cette facon : 
+
+![image](https://github.com/SonnyUplavan/oxygencs-grp02-eq12/assets/24690156/61f7fcba-4788-4505-a619-b6a0d01762d2)
+
 * Permet d'avoir plus d'informations sur l'efficaité du pipeline de build.
-\
-![image]()
+* Les données sont enregistrées sous forme JSon comme on peut voir dans l'exemple ci-dessous :
+
+![image](https://github.com/SonnyUplavan/oxygencs-grp02-eq12/assets/24690156/fd608f65-ead4-4f04-b97c-853c5516de29)
 
 # Temps moyen pour l'ensemble des builds:
 Dans notre cas, nous avons utiliser l'API REST de github pour faire la requete de cette facon : 
