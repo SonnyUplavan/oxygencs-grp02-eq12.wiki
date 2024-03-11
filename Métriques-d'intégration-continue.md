@@ -11,10 +11,15 @@ Voici les métriques utilisés pour l'intégration continue.
 ![image]()
 
 # Temps moyen pour l'ensemble des builds:
-* Permet d'obtenir le temps que prends les builds en moyenne.
-* Cela nous permet donc de savoir si les builds doivent être optimisés.
-\
-![image]()
+Dans notre cas, nous avons utiliser l'API REST de github pour faire la requete de cette facon : 
+
+![image](https://github.com/FASanterre/metrics-h24-grp2-eq12/assets/24690156/45e0f994-0047-495e-b845-882e66ad9cd8)
+
+- La metrique nous permet de connaitre le temps moyen de tous les build dans un temps donnée.
+- Nous pouvons savoir la periode sur laquelle la recherche a été faites dans le retour JSON.
+- Les données sont enregistrées sous forme JSon comme on peut voir dans l'exemple ci-dessous : 
+
+![image](https://github.com/SonnyUplavan/oxygencs-grp02-eq12/assets/24690156/109ecb3f-6955-435c-96c3-c91ac7445afe)
 
 # Temps d'exécution pour un build donné:
 * Permet d'obtenir le temps qu'à pris un build donné.\
