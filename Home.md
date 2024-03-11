@@ -1,9 +1,3 @@
-### Modification du code source (Variables d'environnement)
-[Variables d'environnement](https://github.com/SonnyUplavan/oxygencs-grp02-eq12/wiki/Modification-du-code-source)
-
-### Modification du code source (Base de données)
-[Base de données](https://github.com/SonnyUplavan/oxygencs-grp02-eq12/wiki/Modification-du-code-source)
-
 ### Conteneurisation des applications
 [Conteneurisation](https://github.com/SonnyUplavan/oxygencs-grp02-eq12/wiki/Conteneurisation-des-applications)
 
