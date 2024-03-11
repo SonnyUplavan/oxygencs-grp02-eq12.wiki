@@ -1,7 +1,7 @@
 ### Modification du code source (Variables d'environnement)
 [Variables d'environnement]()
 
-### Modification du code source - Base de données
+### Modification du code source (Base de données)
 [Base de données]()
 
 ### Conteneurisation des applications
