@@ -15,3 +15,9 @@
 
 ### Métriques d'intégration continue
 [Les métriques](https://github.com/SonnyUplavan/oxygencs-grp02-eq12/wiki/M%C3%A9triques-d'int%C3%A9gration-continue)
+
+
+## Laboratoire 3
+
+### Grafana
+[Dashboard Grafana]()
