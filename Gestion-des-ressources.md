@@ -10,4 +10,13 @@ Pour le configMap, nous avons comme variables d'environnement le HOST_ENV qui es
 ### Secrets
 
 Pour les secrets, on retrouve le HOST_TOKEN seulement.
+
 ![image](https://github.com/SonnyUplavan/oxygencs-grp02-eq12/assets/57406943/1ca5898a-2795-43ea-8704-40c62f95cb96)
+
+
+### KubeConfig
+
+On store notre kubeconfig Data Encripter en Base64 dans notre secrets repository dans le repo du projet.
+Ceci est utiliser dans notre pipeline pour deployer nos images dans le cluster k8s.
+
+![image](https://github.com/SonnyUplavan/oxygencs-grp02-eq12/assets/105386387/339af0ed-c99b-4308-89a5-27b25e13ad69)
