@@ -28,7 +28,7 @@
 [HVAC Controller deploy](https://github.com/SonnyUplavan/oxygencs-grp02-eq12/wiki/D%C3%A9ploiement-du-HVAC-Controller-sur-votre-namespace-Kubernetes)
 
 ### Déploiement de MetricsAPI sur votre namespace Kubernetes 
-[MetricsAPI deploy]()
+[MetricsAPI deploy](https://github.com/SonnyUplavan/oxygencs-grp02-eq12/wiki/D%C3%A9ploiement-de-MetricsAPI-sur-votre-namespace-Kubernetes)
 
 ### Ouverture  de MetricsAPI sur votre namespace Kubernetes 
 [Ouverture de MetricsAPI]()
