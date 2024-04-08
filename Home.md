@@ -19,5 +19,20 @@
 
 ## Laboratoire 3
 
+### Gestion des ressources de votre cluster Kubernetes 
+[Gestion des ressources]()
+
+### Déploiement du HVAC Controller sur votre namespace Kubernetes
+[HVAC Controller deploy]()
+
+### Déploiement de MetricsAPI sur votre namespace Kubernetes 
+[MetricsAPI deploy]()
+
+### Ouverture  de MetricsAPI sur votre namespace Kubernetes 
+[Ouverture de MetricsAPI]()
+
+### Déploiement du Cron Job sur votre namespace Kubernetes
+[Cron Job]()
+
 ### Monitoring avec Grafana
 [Grafana](https://github.com/SonnyUplavan/oxygencs-grp02-eq12/wiki/Dashboard-Grafana)
