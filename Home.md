@@ -31,7 +31,7 @@
 [MetricsAPI deploy](https://github.com/SonnyUplavan/oxygencs-grp02-eq12/wiki/D%C3%A9ploiement-de-MetricsAPI-sur-votre-namespace-Kubernetes)
 
 ### Ouverture  de MetricsAPI sur votre namespace Kubernetes 
-[Ouverture de MetricsAPI]()
+[Ouverture de MetricsAPI](https://github.com/SonnyUplavan/oxygencs-grp02-eq12/wiki/Ouverture-de-MetricsAPI-sur-votre-namespace-Kubernetes)
 
 ### Déploiement du Cron Job sur votre namespace Kubernetes
 [Cron Job]()
