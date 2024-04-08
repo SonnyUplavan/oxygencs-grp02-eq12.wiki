@@ -37,4 +37,4 @@
 [Cron Job](https://github.com/SonnyUplavan/oxygencs-grp02-eq12/wiki/D%C3%A9ploiement-du-Cron-Job-sur-votre-namespace-Kubernetes)
 
 ### Monitoring avec Grafana
-[Grafana](https://github.com/SonnyUplavan/oxygencs-grp02-eq12/wiki/Dashboard-Grafana)
+[Grafana](https://github.com/SonnyUplavan/oxygencs-grp02-eq12/wiki/Monitoring-avec-Grafana)
