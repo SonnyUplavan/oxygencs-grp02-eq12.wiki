@@ -1,3 +1,5 @@
+# Laboratoire 2
+
 ### Conteneurisation des applications
 [Conteneurisation](https://github.com/SonnyUplavan/oxygencs-grp02-eq12/wiki/Conteneurisation-des-applications)
 
@@ -17,7 +19,7 @@
 [Les métriques](https://github.com/SonnyUplavan/oxygencs-grp02-eq12/wiki/M%C3%A9triques-d'int%C3%A9gration-continue)
 
 
-## Laboratoire 3
+# Laboratoire 3
 
 ### Gestion des ressources de votre cluster Kubernetes 
 [Gestion des ressources]()
