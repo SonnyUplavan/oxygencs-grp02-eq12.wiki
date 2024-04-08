@@ -26,5 +26,5 @@ Le port 80 est exposed à l'intérieur du cluster et le traffic est router sur l
 
 Un exemple de route pour nos metrics est:
 ```python
-http://146.190.191.28:80/user02eq12/metrics/
+http://146.190.191.28:80/user02eq12/metrics/leadtime-issue
 ```
