@@ -13,5 +13,14 @@ kubectl create secret docker-registry dockerhub-secret
 --docker-server=https://index.docker.io/v1/ 
 --namespace=grp02eq12-namespace
 ```
-
 La raison pourquoi le secret ne fonctionnait pas est que les credentials n'était jamais lus avec succès et donc nous avons eu de la difficulté avec le VolumeMounts pour le secret. La solution ci-haut a toutefois permis de régler le problème autrement.
+
+
+Ingress et clusterIP
+
+![image](https://github.com/SonnyUplavan/oxygencs-grp02-eq12/assets/105386387/900a1aa5-88a4-4f32-8411-f17fb83d34a6)
+
+![image](https://github.com/SonnyUplavan/oxygencs-grp02-eq12/assets/105386387/d0e48a16-8127-45f3-950e-ea8d557489f5)
+
+Le port 80 est exposed à l'intérieur du cluster et le traffic est router sur le 5000 ceci est pareil à notre containerPort dans le fichier de deployment.
+
