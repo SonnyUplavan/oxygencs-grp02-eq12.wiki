@@ -22,7 +22,7 @@
 # Laboratoire 3
 
 ### Gestion des ressources de votre cluster Kubernetes 
-[Gestion des ressources]()
+[Gestion des ressources](https://github.com/SonnyUplavan/oxygencs-grp02-eq12/wiki/Gestion-des-ressources)
 
 ### Déploiement du HVAC Controller sur votre namespace Kubernetes
 [HVAC Controller deploy]()
