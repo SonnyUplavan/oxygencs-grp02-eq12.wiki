@@ -3,3 +3,9 @@
 Le déploiement de Metrics se fait de la même façon que le déploiement du HVAC controller à l'aide d'un fichier deployment qui contient les infos nécessaires au déploiement.
 
 ![image](https://github.com/SonnyUplavan/oxygencs-grp02-eq12/assets/57406943/db3f19ee-7872-4259-8de0-18ad30e1c967)
+
+Cependant, nous avons rencontré quelques difficultés. En effet, nous n'étions pas capable de créer un fichier yaml pour les secrets alors nous avons plutot utiliser la commande suivant pour créer le secret manuellement : 
+
+```python
+kubectl create secret docker-registry dockerhub-secret --docker-username=suplavan --docker-password=Rovers123 --docker-server=https://index.docker.io/v1/ --namespace=grp02eq12-namespace
+```
