@@ -24,3 +24,7 @@ Ingress et clusterIP
 
 Le port 80 est exposed à l'intérieur du cluster et le traffic est router sur le 5000 ceci est pareil à notre containerPort dans le fichier de deployment.
 
+Un exemple de route pour nos metrics est:
+```python
+http://146.190.191.28:80/user02eq12/metrics/
+```
