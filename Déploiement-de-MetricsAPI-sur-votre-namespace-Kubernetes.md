@@ -7,7 +7,11 @@ Le déploiement de Metrics se fait de la même façon que le déploiement du HVA
 Cependant, nous avons rencontré quelques difficultés. En effet, nous n'étions pas capable de créer un fichier yaml pour les secrets alors nous avons plutot utiliser la commande suivant pour créer le secret manuellement : 
 
 ```python
-kubectl create secret docker-registry dockerhub-secret --docker-username=suplavan --docker-password=Rovers123 --docker-server=https://index.docker.io/v1/ --namespace=grp02eq12-namespace
+kubectl create secret docker-registry dockerhub-secret 
+--docker-username=suplavan 
+--docker-password=Rovers123 
+--docker-server=https://index.docker.io/v1/ 
+--namespace=grp02eq12-namespace
 ```
 
 La raison pourquoi le secret ne fonctionnait pas est que les credentials n'était jamais lus avec succès et donc nous avons eu de la difficulté avec le VolumeMounts pour le secret. La solution ci-haut a toutefois permis de régler le problème autrement.
